@@ -1,0 +1,6 @@
+int32 step_number
+amr_game_msgs/ObservationState observation
+amr_game_msgs/ActionCommand action
+float64 reward_delta
+bool collision
+builtin_interfaces/Time timestamp

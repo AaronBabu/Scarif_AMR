@@ -1,0 +1,31 @@
+# Colcon build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ROS logs
+.ros/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Game logs (user-generated data)
+*.jsonl
+
+# Claude
+.claude/

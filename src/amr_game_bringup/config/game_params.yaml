@@ -1,0 +1,43 @@
+/**:
+  ros__parameters:
+    # Zone positions (for reference, actual values in zones.py)
+    zones:
+      START: [0.0, 0.0]
+      PICKUP_A: [3.0, 3.0]
+      PICKUP_B: [-3.0, 3.0]
+      DROPOFF_1: [3.0, -3.0]
+      DROPOFF_2: [-3.0, -3.0]
+      CHARGER: [0.0, -3.0]
+
+    # Game master settings
+    task_points: 10
+    task_time_limit: 60.0
+    battery_drain_per_meter: 0.5
+    battery_charge_rate: 5.0
+    max_tasks_per_episode: 10
+    episode_timeout: 300.0
+
+    # Executor settings
+    turn_kp: 2.0
+    drive_kp: 1.0
+    turn_tolerance: 0.05
+    drive_tolerance: 0.05
+    obstacle_distance: 0.3
+    stuck_timeout: 3.0
+    recovery_backup: 0.3
+    recovery_turn: 0.785
+    control_rate: 20.0
+
+    # Policy settings
+    policy_rate: 1.0
+
+    # Lidar settings
+    lidar_bins: 36
+
+    # Action clamps
+    max_forward: 2.0
+    max_turn: 3.14159
+    max_speed: 1.0
+
+    # Logging
+    log_dir: "~/.amr_game_logs"
